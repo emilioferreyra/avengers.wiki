@@ -1,4 +1,4 @@
-### Pasos para la instación:
+### Pasos para la instalación:
 
 1. XXXXX
 2. XXXXX
